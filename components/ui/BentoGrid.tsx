@@ -1,8 +1,11 @@
 import { useState } from "react";
 import { IoCopyOutline } from "react-icons/io5";
 
-// Also install this npm i --save-dev @types/react-lottie
-import Lottie from "react-lottie";
+import dynamic from "next/dynamic";
+
+// react-lottie pulls in lottie-web, which touches `document` at module scope.
+// Client-only loading keeps `next build` from crashing while prerendering "/".
+const Lottie = dynamic(() => import("react-lottie"), { ssr: false });
 
 import { cn } from "@/lib/utils";
 
