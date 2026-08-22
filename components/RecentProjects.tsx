@@ -6,23 +6,23 @@ import { PinContainer } from "./ui/Pin";
 
 const RecentProjects = () => {
   return (
-    <div className="my-36 lg:my-0">
+    <section id="projects" className="my-36 lg:my-0">
       <h1 className="heading py-24">
         Recent <span className="text-blue-300">Tech Projects</span>
       </h1>
 
-      {/* Adjust grid for responsive layout */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-28 lg:gap-40 max-w-7xl mx-auto pb-32 border-slate-600 border-b-2">
+      {/* Each card needs an explicit width: the pin card inside is absolutely
+          positioned, so it cannot take its size from the track it sits in. */}
+      <div className="flex flex-wrap items-center justify-center gap-x-24 gap-y-44 max-w-7xl mx-auto pb-32 border-slate-600 border-b-2">
         {projects.map((item) => (
-          <div
-            className="lg:min-h-[32.5rem] h-[25rem] flex items-center justify-center w-full"
+          <a
             key={item.id}
+            href={item.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="lg:min-h-[32.5rem] h-[25rem] flex items-center justify-center sm:w-96 w-[80vw]"
           >
-            <a href={item.link} target="_blank" rel="noopener noreferrer">
-              <PinContainer
-                title={item.title}
-                href={item.link}
-              >
+            <PinContainer title={item.title} containerClassName="sm:w-96 w-[80vw]">
                 <div className="relative flex items-center justify-center w-full overflow-hidden h-[20vh] mb-10">
                   <img
                     src={item.img}
@@ -60,12 +60,11 @@ const RecentProjects = () => {
                     </p>
                   </div>
                 </div>
-              </PinContainer>
-            </a>
-          </div>
+            </PinContainer>
+          </a>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

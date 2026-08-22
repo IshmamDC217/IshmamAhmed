@@ -43,7 +43,7 @@ export const FloatingNav = ({
 
         {/* Buttons and menu toggle */}
         <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
-          <Link href="https://github.com" target="_blank">
+          <Link href="https://github.com/IshmamDC217" target="_blank" rel="noopener noreferrer">
             <button
               type="button"
               className="text-white bg-blue-900 focus:outline-none font-medium rounded-2xl text-sm px-4 py-3 text-center border"
@@ -60,7 +60,7 @@ export const FloatingNav = ({
             aria-expanded={menuOpen}
           >
             <span className="sr-only">Open main menu</span>
-            <IoMenu className="w-36 h-36 rounded-md" />
+            <IoMenu className="w-6 h-6 rounded-md" />
           </button>
         </div>
 
