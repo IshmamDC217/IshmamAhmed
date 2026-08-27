@@ -20,10 +20,7 @@ const RecentProjects = () => {
             key={item.id}
           >
             <a href={item.link} target="_blank" rel="noopener noreferrer">
-              <PinContainer
-                title={item.title}
-                href={item.link}
-              >
+              <PinContainer title={item.title}>
                 <div className="relative flex items-center justify-center w-[65vw] sm:w-[45vw] lg:w-[36vw] overflow-hidden h-[25vh] lg:h-[33vh] mb-6 rounded-xl border border-white/20 bg-black/30">
                   <img
                     src={item.img}

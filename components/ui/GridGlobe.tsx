@@ -40,7 +40,7 @@ const GridGlobe = () => {
       endLat: -22.9068,
       endLng: -43.1729,
       arcAlt: 0.1,
-      color: colors[Math.floor(Math.random() * colors.length)],
+      color: colors[0],
     },
     {
       order: 1,
@@ -49,7 +49,7 @@ const GridGlobe = () => {
       endLat: 3.139,
       endLng: 101.6869,
       arcAlt: 0.2,
-      color: colors[Math.floor(Math.random() * colors.length)],
+      color: colors[1],
     },
     {
       order: 2,
@@ -58,7 +58,7 @@ const GridGlobe = () => {
       endLat: 35.6762,
       endLng: 139.6503,
       arcAlt: 0.2,
-      color: colors[Math.floor(Math.random() * colors.length)],
+      color: colors[2],
     },
     // ... Other arc data entries.
   ];
