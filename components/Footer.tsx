@@ -39,7 +39,7 @@ const Footer = () => {
       </div>
       <div className="relative flex mt-16 md:flex-row flex-col justify-between items-center max-w-7xl mx-auto">
         <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-white/30">
-          &copy; 2026 Ishmam Ahmed
+          &copy; {new Date().getFullYear()} Ishmam Ahmed
         </p>
 
         <div className="flex items-center md:gap-3 gap-6">
@@ -49,9 +49,10 @@ const Footer = () => {
               href={info.link || "#"}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={info.name}
               className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-blur-xl bg-white/5 rounded-lg border border-white/10 hover:border-[#84a98c]/40 hover:bg-white/10 hover:shadow-[0_0_20px_rgba(132,169,140,0.3)] transition-all duration-300"
             >
-              <img src={info.img} alt="icons" width={20} height={20} />
+              <img src={info.img} alt="" width={20} height={20} />
             </a>
           ))}
         </div>

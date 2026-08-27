@@ -15,7 +15,7 @@ const Experience = () => {
           <Button
             glowColor="#84a98c"
             key={card.id}
-            duration={Math.floor(Math.random() * 10000) + 10000}
+            duration={10000 + card.id * 2500}
             borderRadius="1.75rem"
             style={{
               borderRadius: `calc(1.75rem* 0.96)`,
